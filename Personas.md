@@ -1,5 +1,5 @@
 # Helfer:
-### Profil### 
+### Profil
 * 20-50 Jahre alt
 * Mehr Männer als Frauen
 ### Eigenschaften
