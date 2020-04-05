@@ -1,3 +1,4 @@
-Unsere non-profit Hilf Helfern WebApp hilft Bürgern mit Vor-Erfahrungen im medizinischen oder sozialen Umfeld, die sich im Notfall in Ihrer Nähe engagieren wollen, indem Helfer mit hilfesuchenden Einrichtung in der Nähe vernetzt und dabei die persönlichen Daten schützt und die Datenempfänger überprüft, im Gegensatz zu Google Forms Lösungen.
-
-Unsere non-profit Hilf Helfern WebApp hilft Einrichtungen im medizinischen oder sozialen Umfeld, die im Notfall schnell Unterstützung aus der Bevölkerung brauchen, indem hilfesuchende Einrichtung mit Helfern in der Nähe einfach vernetzt und dabei die Datenschutzanforderungen eingehalten werden, im Gegensatz zu Google Forms Lösungen.
+# Für Helfer
+Unsere non-profit Hilf Helfern WebApp hilft Bürgern mit Vor-Erfahrungen im medizinischen oder sozialen Umfeld, die sich im Notfall in Ihrer Nähe engagieren wollen, indem sich Helfer mit hilfesuchenden Einrichtung in der Nähe schneller vernetzen und dabei die persönlichen Daten schützt und die Datenempfänger überprüft, im Gegensatz zu Google Forms Lösungen.
+# Für Instiutionen
+Unsere non-profit Hilf Helfern WebApp hilft Einrichtungen im medizinischen oder sozialen Umfeld, die im Notfall schnell Unterstützung aus der Bevölkerung brauchen, indem hilfesuchende Einrichtung mit Helfern in der Nähe einfacher vernetzt und dabei die Datenschutzanforderungen eingehalten werden, im Gegensatz zu Google Forms Lösungen.
