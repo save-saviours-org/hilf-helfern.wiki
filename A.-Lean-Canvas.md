@@ -1,19 +1,19 @@
 ## Problem
-### Institutions we rely on as a society in a crisis like Covid-19 might need to shut down because the lack non-medical staff
+### Institutions
+There are a number of institutions we rely on as a society in a crisis like Covid-19 - especially medical institutions might need to shut down at the height of the crisis because of the lack non-medical staff.
+
 Hospitals in Germany, for example, employ 1.237.646 people (https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Gesundheit/Krankenhaeuser/Tabellen/personal-krankenhaeuser-bl.html). 
+* 186.021 of those are medical personell. 
+* _1.051.625 of those are **NON-MEDICAL PERSONELL**!_ 
 
-186.021 of those are medical personell. 
-
-_1.051.625 of those are **NON-MEDICAL PERSONELL**!_ 
-
-If the non-medical personell for some reason does not manage to show up for work, the whole clinic service is in danger. So if the non-medical personell urgently needs to be substituted to keep the lights on, the clinics could reach out to non-medical citizens with experience in the health sector to jump in until the bottle neck is passed. Institutions that look for non-medical citizens to support them are challenged
+If the non-medical personell for some reason does not manage to show up for work, the whole clinic service is in danger. So if the non-medical personell urgently needs to be substituted to keep the lights on, the clinics could reach out to non-medical citizens with experience in the health sector to jump in until the bottle neck is passed. Institutions that look for non-medical citizens to support them have a problem
 to 
 - find non-medical resources with the right experience quickly
 - get access to volunteers in their proximity
 - gather and view volunteer data in a data-security and GDPR compliant way
 - find the right platform with the right kind of helpers out of the multitude of new offerings
 ### Citizens... 
-who want to help the core support infrastructure (medical and social institutions and government bodies) during crisis are challenged to
+who want to help the core support infrastructure (medical and social institutions and government bodies) during crisis have a problem to
 - find the right opportunity to help that is close to where they live
 - keep their data safe while sharing it easily with support-seeking institutions
 - find the right offering that matches their experience
