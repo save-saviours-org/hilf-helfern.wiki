@@ -63,7 +63,7 @@ contact network in government and institutions to push the growth
 * Pilot innovators
 * existing google forms solutions that want to switch to GDPR compliant and open source solution
 ## Cost Structure
-* 1000 Euro per month Azure and SQL
+* 1000-2000 Euro per year for Azure and SQL services
 * 10 Euro per year for URL
 ## Revenue Streams
 Sponsors
