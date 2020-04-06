@@ -22,8 +22,7 @@ Many different Google Forms, Wir Helfen Helfern, HR activities of institutions, 
 ## Key Metrics
 - volunteer / institution ratio in a region
 - new volunteers per week 
-- new institutioins per week
-- # of institutions
+- new institutions per week
 
 ## Unique Value Proposition
 Our non-profit WebApp Save-Saviours helps institutions that need non-medical personell during a crisis like Covid-19 to keep the lights on and continue operations, by finding local volunteers fast, easy and for free, while adhering to GDPR, unlike a Google Forms solution.
@@ -41,12 +40,17 @@ contact network in government and institutions to push the growth
 * Societies (e.g. German Medical Society)
 * Linked-in
 * Xing
-* Social NGOs (DRK, Caritas, Diakonie, ASB, etc.)
+* NGOs (DRK, Caritas, Diakonie, ASB, etc.)
 * Government bodies
 
 ## Customer Segments
-volunteers with experience in medical or social sectors
-institutions that need non-medical-qualified resources urgently during crisis to keep the lights on
+* volunteers with experience in medical or social sectors
+* institutions that need non-medical-qualified resources urgently during crisis to keep the lights on
+* medical clinics
+* medical clusters (Ärztehäuser)
+* NGOs (DRK, Caritas, Diakonie, ASB, etc.)
+  * regional organisations
+  * national organisations
 ### (Early Adopters)
 
 ## Cost Structure
