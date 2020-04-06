@@ -52,13 +52,25 @@ contact network in government and institutions to push the growth
 * Government bodies
 
 ## Customer Segments
+Volunteer segments/sources
 * volunteers with experience in medical or social sectors
+
+Institution Segments/Types
 * institutions that need non-medical-qualified resources urgently during crisis to keep the lights on
 * medical hospitals
 * medical clusters (Ärztehäuser)
 * NGOs (DRK, Caritas, Diakonie, ASB, etc.)
   * regional organisations
   * national organisations
+
+Mulitpliers
+* NGOs (DRK, Caritas, Diakonie, ASB, etc.)
+  * regional organisations
+  * national organisations
+* professional associations
+* Rotary Club / Lions Club
+
+
 ### (Early Adopters)
 * Pilot innovators
 * existing google forms solutions that want to switch to GDPR compliant and open source solution
