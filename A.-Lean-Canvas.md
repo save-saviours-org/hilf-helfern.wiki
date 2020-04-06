@@ -21,7 +21,7 @@ who want to help the core support infrastructure (medical and social institution
 - find the right offering platform where the right institutions are on
 
 ## Solution
-Between 1997 and 2010 alone, 1.5mn Zivildienstleistende have served their country - many of which have gained experience in non-medical functions within the medical and social sector (https://de.statista.com/statistik/daten/studie/70600/umfrage/einberufungen-zum-zivildienst-pro-jahr/). Also there are close to 1mn member of the voluntary fire brigade, that could qualify for non-medical functions in the medical and social sector.
+Between 1997 and 2010 alone, 1.5mn Zivildienstleistende have served in Germany - many of which have gained experience in non-medical functions within the medical and social sector (https://de.statista.com/statistik/daten/studie/70600/umfrage/einberufungen-zum-zivildienst-pro-jahr/). Also there are close to 1mn member of the voluntary fire brigade in Germany, that could qualify for non-medical functions in the medical and social sector.
 A nation-wide digital register of citizens with past experience in the medical or social sector, where vetted institutions can find local volunteers based on their experience if they are in need - while keeping everyones data safe.
 ### (Existing Solution)
 Many different Google Forms, Wir Helfen Helfern, HR activities of institutions, community network of the institution, direct cold calls of helpers to institutions
