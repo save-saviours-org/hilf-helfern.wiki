@@ -54,7 +54,7 @@ contact network in government and institutions to push the growth
 ## Customer Segments
 * volunteers with experience in medical or social sectors
 * institutions that need non-medical-qualified resources urgently during crisis to keep the lights on
-* medical clinics
+* medical hospitals
 * medical clusters (Ärztehäuser)
 * NGOs (DRK, Caritas, Diakonie, ASB, etc.)
   * regional organisations
