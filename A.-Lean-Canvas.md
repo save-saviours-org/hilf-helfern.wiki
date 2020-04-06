@@ -7,27 +7,42 @@ to
 - gather and view volunteer data in a data-security and GDPR compliant way
 - find the right platform with the right kind of helpers out of the multitude of new offerings
 ### Citizens... 
-who want to help the core support infrastructure (medical and social institutions and government bodies) during crisis are challenged
-- to find the right opportunity to help that is close to where they live
-- to keep their data save while sharing it easily with support-seeking institutions
-- to find the right offering that matches their experience
-- to find the right offering that matches their experience
-- to find the right offering platform where the right institutions are on
+who want to help the core support infrastructure (medical and social institutions and government bodies) during crisis are challenged to
+- find the right opportunity to help that is close to where they live
+- keep their data safe while sharing it easily with support-seeking institutions
+- find the right offering that matches their experience
+- find the right offering that matches their experience
+- find the right offering platform where the right institutions are on
 
 ## Solution
-
+A nation-wide digital register of citizens with past experience in the medical or social sector, where vetted institutions can find local volunteers based on their experience if they are in need - while keeping everyones data safe.
 ### (Existing Solution)
-
-## Solution
+Many different Google Forms, Wir Helfen Helfern, HR activities of institutions, community network of the institution, direct cold calls of helpers to institutions
 
 ## Key Metrics
+- volunteer / institution ratio in a region
+- new volunteers per week 
+- new institutioins per week
+- # of institutions
 
 ## Unique Value Proposition
-
+Our non-profit WebApp Save-Saviours helps institutions that need non-medical personell during a crisis like Covid-19 to keep the lights on and continue operations, by finding local volunteers fast, easy and for free, while adhering to GDPR, unlike a Google Forms solution.
+ 
 ### (Unfair Advantage)
-
+GDPR compliant application design
+Reuse of existing code-base 
+contact network in government and institutions to push the growth
 
 ## Channels
+* Our Web-App
+* Twitter
+* Facebook
+* Instagram
+* Societies (e.g. German Medical Society)
+* Linked-in
+* Xing
+* Social NGOs (DRK, Caritas, Diakonie, ASB, etc.)
+* Government bodies
 
 ## Customer Segments
 volunteers with experience in medical or social sectors
