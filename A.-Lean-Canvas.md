@@ -1,6 +1,8 @@
 ## Problem
 ### Institutions we rely on as a society in a crisis like Covid-19...
-like clinics employ 1.237.646 people in Germany (https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Gesundheit/Krankenhaeuser/Tabellen/personal-krankenhaeuser-bl.html). 186.021 of those are medical personell. 1.051.625 of those are NON-MEDICAL PERSONELL! If the non-medical personell for some reason does not manage to show up for work, the whole clinic service is in danger. So if the non-medical personell urgently needs to be substituted to keep the lights on, the clinics could reach out to non-medical citizens with experience in the health sector to jump in until the bottle neck is passed. Institutions that look for non-medical citizens to support them are challenged
+like clinics employ 1.237.646 people in Germany (https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Gesundheit/Krankenhaeuser/Tabellen/personal-krankenhaeuser-bl.html). 
+186.021 of those are medical personell. 
+_1.051.625 of those are** NON-MEDICAL PERSONELL**!_ If the non-medical personell for some reason does not manage to show up for work, the whole clinic service is in danger. So if the non-medical personell urgently needs to be substituted to keep the lights on, the clinics could reach out to non-medical citizens with experience in the health sector to jump in until the bottle neck is passed. Institutions that look for non-medical citizens to support them are challenged
 to 
 - find non-medical resources with experience quickly
 - get access to volunteers in their proximity
