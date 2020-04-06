@@ -1,6 +1,6 @@
 ## Problem
-### Institutions we rely on as a society in a crisis like Covid-19...
-like clinics employ 1.237.646 people in Germany (https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Gesundheit/Krankenhaeuser/Tabellen/personal-krankenhaeuser-bl.html). 
+### Institutions we rely on as a society in a crisis like Covid-19 might need to shut down because the lack non-medical staff
+Hospitals in Germany, for example, employ 1.237.646 people (https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Gesundheit/Krankenhaeuser/Tabellen/personal-krankenhaeuser-bl.html). 
 
 186.021 of those are medical personell. 
 
