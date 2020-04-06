@@ -1,6 +1,6 @@
 ## Problem
 ### Institutions we rely on as a society in a crisis like Covid-19...
-like clinics employ 1.237.646 people in Germany. 186.021 of those are medical personell. 1.051.625 of those are NON-MEDICAL PERSONELL! If the non-medical personell for some reason does not manage to show up for work, the whole clinic service is in danger. So if the non-medical personell urgently needs to be substituted to keep the lights on, the clinics could reach out to non-medical citizens with experience in the health sector to jump in until the bottle neck is passed. Institutions that look for non-medical citizens to support them are challenged
+like clinics employ 1.237.646 people in Germany (https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Gesundheit/Krankenhaeuser/Tabellen/personal-krankenhaeuser-bl.html). 186.021 of those are medical personell. 1.051.625 of those are NON-MEDICAL PERSONELL! If the non-medical personell for some reason does not manage to show up for work, the whole clinic service is in danger. So if the non-medical personell urgently needs to be substituted to keep the lights on, the clinics could reach out to non-medical citizens with experience in the health sector to jump in until the bottle neck is passed. Institutions that look for non-medical citizens to support them are challenged
 to 
 - find non-medical resources with experience quickly
 - get access to volunteers in their proximity
@@ -15,6 +15,7 @@ who want to help the core support infrastructure (medical and social institution
 - find the right offering platform where the right institutions are on
 
 ## Solution
+Between 1997 and 2010 alone, 1.5mn Zivildienstleistende have served their country - many of which have gained experience in non-medical functions within the medical and social sector (https://de.statista.com/statistik/daten/studie/70600/umfrage/einberufungen-zum-zivildienst-pro-jahr/). Also there are close to 1mn member of the voluntary fire brigade, that could qualify for non-medical functions in the medical and social sector.
 A nation-wide digital register of citizens with past experience in the medical or social sector, where vetted institutions can find local volunteers based on their experience if they are in need - while keeping everyones data safe.
 ### (Existing Solution)
 Many different Google Forms, Wir Helfen Helfern, HR activities of institutions, community network of the institution, direct cold calls of helpers to institutions
@@ -52,11 +53,13 @@ contact network in government and institutions to push the growth
   * regional organisations
   * national organisations
 ### (Early Adopters)
-
+Pilot innovators
+existing google forms solutions that want to switch to GDPR compliant and open source solution
 ## Cost Structure
-
+1000 Euro per month Azure and SQL
+10 Euro per year for URL
 ## Revenue Streams
-
+Sponsors
 
 
 https://www.youtube.com/watch?v=pvIN9STpzCQ
