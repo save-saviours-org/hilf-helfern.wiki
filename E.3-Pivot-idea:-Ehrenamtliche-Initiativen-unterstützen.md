@@ -1,0 +1,1 @@
+Tafel, Frauenhäuser, Behindertenwerkstätten, Pflegeeinrichtungen etc. sind auf freiwillige Helfer angewiesen - wenn die krank werden oder ausfallen brauchen sie schnell Ersatz - vielleicht aus hilf-helfern volunteers.
