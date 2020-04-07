@@ -1,3 +1,4 @@
+# Pivot Idea:
 [20:47, 4/7/2020] +49 xxxx: Was wirklich gut wäre, wäre ein Meldesystem von Intensivbetten und Verlegungslogistik über die Bundesländer hinaus und am besten ganz Europa weit  
 [20:48, 4/7/2020] +49 xxxx: Könnt ihr das machen?  
 [21:06, 4/7/2020] Tom: na das ist mal ein thema..  
