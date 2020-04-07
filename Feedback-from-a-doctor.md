@@ -1,13 +1,14 @@
-Kassenärtztliche Vereinigung
-Landratsämter Katastrophenschutz Behörde
+# Feedback aus Bayern:
 
-Markus.brunner@traunstein.bayern
+Kassenärtztliche Vereinigung pusht viele Infos an die Ärzte zum Vorgehen oder Verhalten.
+
+Landratsämter Katastrophenschutz Behörde orchestrieren die Verteilung und Unterstützung
 
 Klinken sind Riesen Betriebe, kannst Teams splitten und hast nur Notbetrieb - dh 70% der Hilfskräfte sind in reserve und die Klinken verfolgen ihre Pandemie Pläne.
 
 Pflegeheime haben diese Reserve nicht bei Krankheitsnotfällen der Hilfskräfte.
 
-Helfer brauchen ein Gesundheitszeugnis!
+Helfer brauchen ein Gesundheitszeugnis! Die Klinikleitung müsste das ohne akzeptieren, da dies länger dauert und damit die Verantwortung übernehmen - schwierig.
 
 Kommunale Hilfskräfte werden vielleicht eher benötigt?
 
