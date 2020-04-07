@@ -1,4 +1,6 @@
 # Feedback aus Bayern:
+## TLTR
+Umsetzung in Kliniken wird schwierig - pushen der Idee über Kassenärztliche Vereinigung - Helfer brauchen Gesunheitszeugnisse - Gemeinnützigen Einrichtungen fehlen Freiwillige
 
 Kassenärtztliche Vereinigung pusht viele Infos an die Ärzte zum Vorgehen oder Verhalten.
 
