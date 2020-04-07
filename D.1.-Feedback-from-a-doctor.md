@@ -1,7 +1,6 @@
-# Feedback aus Bayern:
 ## TLTR
 Umsetzung in Kliniken wird schwierig - pushen der Idee über Kassenärztliche Vereinigung - Helfer brauchen Gesunheitszeugnisse - Gemeinnützigen Einrichtungen fehlen Freiwillige
-
+# Feedback aus Bayern
 Kassenärtztliche Vereinigung pusht viele Infos an die Ärzte zum Vorgehen oder Verhalten.
 
 Landratsämter Katastrophenschutz Behörde orchestrieren die Verteilung und Unterstützung
