@@ -1,0 +1,1 @@
+Die Katastrophenschutzbehörde (Landkreis) bedient sich zur Zeit z.B. aus dem Bauhof Mitarbeitern für Corona Tätigkeiten (Masken abpacken für die Verteilung an Ärzte etc.) - wenn die ausfallen oder nicht mehr ausreichen könnten hilf-helfern volunteers einspringen
