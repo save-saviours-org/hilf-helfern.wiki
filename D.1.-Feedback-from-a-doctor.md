@@ -1,5 +1,5 @@
 ## TLTR
-Umsetzung in Kliniken wird schwierig - pushen der Idee über Kassenärztliche Vereinigung - Helfer brauchen Gesunheitszeugnisse - Gemeinnützigen Einrichtungen fehlen Freiwillige
+Umsetzung in Kliniken wird schwierig - Kassenärztliche Vereinigung ist Multiplikator - Katastrophenschutzbehörde im Landkreis ist der kommunale Ansprechpartner - Helfer brauchen Gesunheitszeugnisse - Gemeinnützigen Einrichtungen fehlen Freiwillige
 # Feedback aus Bayern
 Kassenärtztliche Vereinigung pusht viele Infos an die Ärzte zum Vorgehen oder Verhalten.
 
