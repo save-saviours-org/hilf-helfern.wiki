@@ -1,4 +1,5 @@
 ### TLDR 
+Zur Zeit gibt es kein Melderegister für Intensivbetten - im Notfall bei Überbelegung müssen Patienten aber aus einem Hotspot in weniger belegte Krankenhäuser verlegt werden. 
 Meldesystem von Intensivbetten und Verlegungslogistik über die Bundesländer hinaus und am besten ganz Europa weit
 # Pivot Idea:
 [20:47, 4/7/2020] +49 xxxx: Was wirklich gut wäre, wäre ein Meldesystem von Intensivbetten und Verlegungslogistik über die Bundesländer hinaus und am besten ganz Europa weit  
