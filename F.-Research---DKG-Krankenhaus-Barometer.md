@@ -1,0 +1,1 @@
+https://www.dkgev.de/fileadmin/default/Mediapool/3_Service/3.4._Publikationen/3.4.5._Krankenhaus_Barometer/Krankenhaus_Barometer_2019.pdf
